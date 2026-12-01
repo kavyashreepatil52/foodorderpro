@@ -22,7 +22,7 @@ login.png
 ![Menu](screenshots/menu.png)
 
 ### Order Tracking
-![Order tracking](screenshots/orders.png)
+![Order tracking](screenshots/Screenshot%202026-12-01%20154339.png)
 
 ### Kitchen Board
 ![Kitchen board](screenshots/kitchen.png)
