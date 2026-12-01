@@ -16,7 +16,7 @@ A full-stack web application that helps restaurants manage orders, menus and cus
 ## Screenshots
 
 ### Login
-![Login](screenshots/login.png)
+login.png
 
 ### Menu
 ![Menu](screenshots/menu.png)
