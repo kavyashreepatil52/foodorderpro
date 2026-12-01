@@ -20,14 +20,8 @@ A full-stack web application that helps restaurants manage orders, menus and cus
 ### Menu
 ![Menu](screenshots/menu.png)
 
-### Order Tracking
-![Order tracking](screenshots/Screenshot%202026-12-01%20154339.png)
-
 ### Kitchen Board
 ![Kitchen board](screenshots/kitchen.png)
-
-### Admin Reports
-![Admin reports](screenshots/reports.png)
 
 ### PostgreSQL Database (pgAdmin)
 ![PostgreSQL database](database.png)
