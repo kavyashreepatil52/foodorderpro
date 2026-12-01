@@ -31,7 +31,7 @@ login.png
 ![Admin reports](screenshots/reports.png)
 
 ### PostgreSQL Database (pgAdmin)
-![PostgreSQL database](screenshots/database.png)
+database.png
 
 ## Features
 - Secure login with JWT authentication and role-based access (Customer, Kitchen, Admin)
