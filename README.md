@@ -12,11 +12,10 @@ A full-stack web application that helps restaurants manage orders, menus and cus
 | Customer | customer | Customer@12345 |
 | Kitchen staff | kitchen | Kitchen@12345 |
 | Admin | admin | Admin@12345 |
-
 ## Screenshots
 
 ### Login
-login.png
+![Login](screenshots/login.png)
 
 ### Menu
 ![Menu](screenshots/menu.png)
@@ -31,7 +30,7 @@ login.png
 ![Admin reports](screenshots/reports.png)
 
 ### PostgreSQL Database (pgAdmin)
-database.png
+![PostgreSQL database](database.png)
 
 ## Features
 - Secure login with JWT authentication and role-based access (Customer, Kitchen, Admin)
